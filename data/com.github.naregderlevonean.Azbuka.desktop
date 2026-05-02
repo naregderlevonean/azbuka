@@ -1,0 +1,13 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=0.1
+Type=Application
+Terminal=false
+Name=Azbuka
+Comment=Russian Cyrillic transliteration tool
+Exec=azbuka
+Icon=com.github.naregderlevonean.Azbuka
+Categories=Utility;GTK;
+Terminal=false
+StartupNotify=true
+

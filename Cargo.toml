@@ -1,0 +1,10 @@
+[package]
+name = "azbuka"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cranberry = "0.1.0"
+gtk = { version = "0.8", package = "gtk4" }
+adw = { version = "0.6", package = "libadwaita", features = ["v1_2"] }
+glib = "0.19"
