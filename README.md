@@ -48,11 +48,13 @@ yay -S azbuka-git
 ### From Source
 
 ```bash
-git clone [https://github.com/naregderlevonean/cranberry.git](https://github.com/naregderlevonean/cranberry.git)
-cd cranberry
+git clone https://github.com/naregderlevonean/azbuka.git
+cd azbuka
 cargo build --release
-./target/release/azbuka
+cargo install --path .
 ```
+
+*(Ensure `~/.cargo/bin` is in your `$PATH`)*
 
 
 
