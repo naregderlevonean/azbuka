@@ -1,3 +1,9 @@
+![Azbuka](ata/icons/hicolor/scalable/apps/com.github.naregderlevonean.Azbuka.svg)
+
+
+
+
+
 # Azbuka
 
 **Azbuka** provides a streamlined interface for converting Russian Cyrillic text using a vast library of international and historical standards:
