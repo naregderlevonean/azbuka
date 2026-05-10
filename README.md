@@ -1,4 +1,4 @@
-![Azbuka](ata/icons/hicolor/scalable/apps/com.github.naregderlevonean.Azbuka.svg)
+![Azbuka](data/icons/hicolor/scalable/apps/com.github.naregderlevonean.Azbuka.svg)
 
 
 
